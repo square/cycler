@@ -7,8 +7,10 @@ workflows:
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-java@v1.4.5'
         - 'actions/upload-artifact@v2.3.1'
-        - 'github/gh-actions-lock@verify/v0.5.1'
         - 'reactivecircus/android-emulator-runner@v2.38.0'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
+        - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
         ref: 'v2.8.0'
